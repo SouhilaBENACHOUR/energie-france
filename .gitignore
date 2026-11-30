@@ -1,6 +1,15 @@
 # Secrets
 .env
 
-# Python
+# Data (too heavy for GitHub, re-downloaded by scripts)
+data/
+
+# Python environment
 .venv/
 __pycache__/
+
+# Notebooks: temporary files
+.ipynb_checkpoints/
+
+# Test scripts with keys (Souhila)
+scripts/test_rte.py
