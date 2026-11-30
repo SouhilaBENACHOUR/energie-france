@@ -1,0 +1,9 @@
+# données (trop lourdes pour GitHub)
+data/
+# environnement Python
+.venv/
+__pycache__/
+# notebooks : fichiers temporaires
+.ipynb_checkpoints/
+# scripts de test (contiennent des essais de clé)
+scripts/test_rte.py
