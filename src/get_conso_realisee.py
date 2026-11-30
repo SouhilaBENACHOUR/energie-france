@@ -34,7 +34,7 @@ while d < fin:
     time.sleep(0.5)                     # ne pas surcharger l'API
 
 df = pd.DataFrame(lignes).drop_duplicates("datetime")
-df.to_csv("data/raw/rte_conso_realisee.csv", index=False)
+df.to_csv("data/interim/rte_conso_realisee.csv", index=False)
 print(df.shape)
 print("première date :", df.datetime.min())
 print("dernière date :", df.datetime.max())

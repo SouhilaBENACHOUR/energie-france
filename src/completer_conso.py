@@ -5,7 +5,7 @@ import pandas as pd
 
 KEY = os.environ["RTE_KEY"]
 URL = "https://digital.iservices.rte-france.com/open_api/consumption/v1/short_term"
-FICHIER = "data/raw/rte_conso_realisee.csv"
+FICHIER = "data/interim/rte_conso_realisee.csv"
 
 def jeton():
     return requests.post("https://digital.iservices.rte-france.com/token/oauth/",

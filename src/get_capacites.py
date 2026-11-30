@@ -23,6 +23,6 @@ for annee in range(2019, 2027):
             lignes.append({"annee": annee, "filiere": v["type"], "capacite_mw": v["value"]})
 
 df = pd.DataFrame(lignes)
-df.to_csv("data/raw/rte_capacites.csv", index=False)
+df.to_csv("data/interim/rte_capacites.csv", index=False)
 print(df.shape)
 print(df.head(15))
