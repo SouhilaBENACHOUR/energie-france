@@ -1,2 +1,4 @@
 tzdata
 pandas
+ipykernel
+matplotlib
